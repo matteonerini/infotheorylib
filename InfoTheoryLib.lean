@@ -210,6 +210,7 @@ public import InfoTheoryLib.MutualInformation.Conditional
 public import InfoTheoryLib.MutualInformation.Continuity
 public import InfoTheoryLib.MutualInformation.Convexity
 public import InfoTheoryLib.MutualInformation.CsiszarSum
+public import InfoTheoryLib.MutualInformation.Recovery
 public import InfoTheoryLib.Network.BC3Cardinality
 public import InfoTheoryLib.Network.BCBits
 public import InfoTheoryLib.Network.BCBounds
